@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS PALAVRAS",
+  "description": "Jogo de adivinhar palavras por proximidade semântica em Português com 100 fases curadas e Modo Live interativa para TikTok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
